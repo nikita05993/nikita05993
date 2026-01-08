@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi 👋, I'm Nikita Taneja  
 
-<!--
-**nikita05993/nikita05993** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics & Communication Engineering Undergraduate (2022–2026)  
+💻 Interested in Web Development, Python & Real-Time Applications  
+🚀 Actively seeking Internship / Entry-Level Opportunities  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- **Languages:** C, C++, Python  
+- **Web:** HTML, CSS, JavaScript  
+- **Backend:** Node.js (Basics)  
+- **Database:** SQL  
+- **Tools:** Git, GitHub, VS Code  
+
+---
+
+## 📌 Featured Projects
+### 🔹 Real-Time Chat Application
+- Tech: HTML, CSS, JavaScript, Node.js, Socket.io  
+- Features: Real-time messaging, multi-user support, responsive UI  
+
+### 🔹 Smart Communication Glove (Assistive Tech)
+- Tech: Arduino UNO, Flex Sensors, Accelerometer, Bluetooth  
+- Converts hand gestures into text/audio for speech-impaired users  
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: https://linkedin.com/in/nikita-taneja-a42a79304  
+- Email: nikitataneja0524@gmail.com  
+
+---
+
+⭐ *Always learning and building real-world projects*
+
+
